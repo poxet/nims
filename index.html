@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="NIMS – Nätverk inom moderna språk. En öppen plattform där språklärare kan hitta, dela och vidareutveckla undervisningsmaterial." />
+    <title>NIMS – Nätverk inom moderna språk</title>
+    <link rel="icon" href="assets/nims-logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="NIMS startsida">
+        <img src="assets/nims-logo.png" alt="NIMS – Nätverk inom moderna språk" />
+      </a>
+      <nav class="main-nav" aria-label="Huvudmeny">
+        <a href="#material">Material</a>
+        <a href="#dela">Dela</a>
+        <a href="#opensource">Open source</a>
+        <a href="mailto:kontakt@nims.se" class="nav-button">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-content">
+          <p class="eyebrow">Av språklärare, för språklärare</p>
+          <h1>Nätverk inom moderna språk</h1>
+          <p class="lead">
+            NIMS är en öppen plattform där lärare i moderna språk kan hitta,
+            dela och vidareutveckla undervisningsmaterial tillsammans.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#material">Utforska material</a>
+            <a class="button secondary" href="#dela">Dela eget material</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Sammanfattning av NIMS">
+          <h2>En gemensam resursbank</h2>
+          <p>
+            Material, idéer och teknik som kan växa öppet över tid genom
+            samarbete, återanvändning och tydliga licenser.
+          </p>
+          <div class="feature-grid">
+            <article>
+              <span aria-hidden="true">📚</span>
+              <h3>Ta del av material</h3>
+              <p>Lektioner, övningar, mallar och upplägg.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">🔁</span>
+              <h3>Dela material</h3>
+              <p>Bidra med sådant fler lärare kan ha nytta av.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">🌍</span>
+              <h3>Open source</h3>
+              <p>Utveckla plattformen öppet och långsiktigt.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">🤝</span>
+              <h3>Samarbete</h3>
+              <p>Ett nätverk där lärare hjälper varandra framåt.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="material" class="section section-light">
+        <div class="section-inner">
+          <p class="eyebrow">Material</p>
+          <h2>Hitta undervisningsmaterial som går att använda och anpassa</h2>
+          <p>
+            NIMS ska samla material för flera språk, nivåer och arbetsområden.
+            Målet är att göra det enkelt att hitta resurser som går att använda
+            direkt eller bygga vidare på.
+          </p>
+          <div class="cards three-columns">
+            <article class="card">
+              <h3>Lektioner</h3>
+              <p>Färdiga lektionsupplägg och aktiviteter för klassrummet.</p>
+            </article>
+            <article class="card">
+              <h3>Övningar</h3>
+              <p>Material för ordkunskap, grammatik, samtal och hörförståelse.</p>
+            </article>
+            <article class="card">
+              <h3>Projekt</h3>
+              <p>Större arbetsområden, teman, uppgifter och bedömningsstöd.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="dela" class="section">
+        <div class="section-inner split">
+          <div>
+            <p class="eyebrow">Dela</p>
+            <h2>Bidra med material som hjälper fler</h2>
+            <p>
+              Plattformen bygger på att lärare delar med sig av material,
+              idéer och förbättringar. Ett upplägg som fungerar i ett klassrum
+              kan bli en resurs för många andra.
+            </p>
+          </div>
+          <aside class="panel">
+            <h3>Kommande funktioner</h3>
+            <ul>
+              <li>Ladda upp och kategorisera material</li>
+              <li>Sök efter språk, nivå och tema</li>
+              <li>Föreslå förbättringar och nya versioner</li>
+              <li>Tydliga licenser för återanvändning</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="opensource" class="section section-dark">
+        <div class="section-inner narrow center">
+          <p class="eyebrow">Open source</p>
+          <h2>En öppen plattform för moderna språk</h2>
+          <p>
+            NIMS är tänkt som en open-source-plattform. Det betyder att både
+            innehåll och teknik kan utvecklas öppet, långsiktigt och tillsammans
+            med dem som använder plattformen.
+          </p>
+          <a class="button light" href="mailto:kontakt@nims.se">Kontakta oss</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> NIMS – Nätverk inom moderna språk</p>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
